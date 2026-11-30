@@ -1,5 +1,78 @@
 [
   {
+    "fetched_at": "2026-11-30T19:54:34.063710",
+    "published_at": "2026-11-29T11:37:44Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Radosław Sikorski komentuje pomysł prezydenta. \"Nie widzę w konstytucji upoważnienia\"",
+    "description": "Karol Nawrocki ogłosił nabór do Akademii Prezydenckiej, która miałaby kształtować młodych liderów. Do pomysłu odniósł się Radosław Sikorski, który ocenił, że w Konstytucji nie ma uprawnień prezydenta do działalności edukacyjnej.",
+    "url": "https://wiadomosci.onet.pl/kraj/radoslaw-sikorski-komentuje-pomysl-prezydenta-nie-widze-w-konstytucji-upowaznienia/t24pqbk",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": [
+      "Karol Nawrocki",
+      "Radosław Sikorski"
+    ]
+  },
+  {
+    "fetched_at": "2026-11-30T19:54:34.238841",
+    "published_at": "2026-11-29T08:07:26Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "EU media",
+    "source_domain": "bild.de",
+    "source": "Bild",
+    "title": "Geheimoperation Deutschland - General erklärt, wie er uns auf den Ernstfall vorbereitet",
+    "description": "General André Bodemann erklärt den Operationsplan Deutschland.",
+    "url": "https://www.bild.de/politik/inland/vorbereitungen-laufen-laengst-im-hintergrund-geheimoperation-deutschland-6b08fa6809772de371850bca",
+    "keyword": "country_terms",
+    "category": "Europe / EU",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-11-30T19:54:34.591173",
+    "published_at": "2026-11-29T06:21:51Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "vedomosti.ru",
+    "source": "Vedomosti.ru",
+    "title": "Onet: Польша допустила конфликт с Россией при атаке на Прибалтику",
+    "description": "Польша намерена отправить войска в бой в случае вооруженной российской провокации против одного из государств Балтии. Новости Ведомости, 29 ноября 2026.",
+    "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416298-onet-polsha-dopustila",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-11-30T19:54:34.066294",
+    "published_at": "2026-11-29T04:02:18Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa. Prognoza pogody w dniu 29.11.2026",
+    "description": "Warszawa - jaka będzie pogoda w twoim mieście? Czy aura w dniu 29.11.2026 sprzyjać będzie przebywaniu na świeżym powietrzu? Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne. Prognoza pogody - województwo mazowieckie.",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-29112026/th4dknx",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-11-30T19:54:34.066678",
+    "published_at": "2026-11-28T20:59:44Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Nowy sondaż. Polacy ocenili weto prezydenta do ustawy o usługach cyfrowych",
+    "description": "Polacy są nadal mocno podzieleni w ocenie decyzji prezydenta Nawrockiego, który w połowie listopada zawetował ustawę o usługach cyfrowych. Z sondażu United Surveys IBRiS dla Wirtualnej Polski wynika jednak, że więcej jest zwolenników weta. W ubiegłym tygodniu…",
+    "url": "https://wiadomosci.onet.pl/kraj/nowy-sondaz-polacy-ocenili-weto-prezydenta-do-ustawy-o-uslugach-cyfrowych/7nwqnyd",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": []
+  },
+  {
     "fetched_at": "2026-11-29T15:58:19.045994",
     "published_at": "2026-11-28T13:49:59Z",
     "source_type": "Newspaper / Magazine",
