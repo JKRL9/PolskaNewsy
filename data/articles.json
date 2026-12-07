@@ -1,5 +1,47 @@
 [
   {
+    "fetched_at": "2026-12-07T20:27:49.466930",
+    "published_at": "2026-12-06T04:52:28Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "vedomosti.ru",
+    "source": "Vedomosti.ru",
+    "title": "Myśl Polska: Евросоюз навредил себе, отказавшись от газа из России",
+    "description": "Совет ЕС в январе 2026 г. окончательно утвердил график полного запрета импорта российского газа. Новости Ведомости, 6 декабря 2026.",
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/06/1418359-myl-polska-evrosoyuz-navredil",
+    "keyword": "country_terms",
+    "category": "Europe / EU",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-07T20:27:49.467065",
+    "published_at": "2026-12-05T17:12:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "pravda.com.ua",
+    "source": "Pravda.com.ua",
+    "title": "Міністр оборони Британії підтримав Польщу, яка закликала збивати ракети РФ над Україною",
+    "description": "Вес Стрітінг заявив про важливість захисту повітряного простору НАТО біля кордону України та закликав посилити підтримку.",
+    "url": "https://www.pravda.com.ua/news/2026/12/05/8066233/",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-07T20:27:49.467189",
+    "published_at": "2026-12-05T17:12:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "pravda.com.ua",
+    "source": "Pravda.com.ua",
+    "title": "Министр обороны Великобритании поддержал Польшу, которая призвала сбивать ракеты РФ над Украиной",
+    "description": "Вэс Стритинг заявил о важности защиты воздушного пространства НАТО у границы с Украиной и призвал усилить поддержку.",
+    "url": "https://www.pravda.com.ua/rus/news/2026/12/05/8066233/",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
     "fetched_at": "2026-12-06T16:05:55.460622",
     "published_at": "2026-12-05T14:48:47Z",
     "source_type": "Newspaper / Magazine",
