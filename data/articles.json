@@ -1,5 +1,66 @@
 [
   {
+    "fetched_at": "2026-12-12T00:06:25.700299",
+    "published_at": "2026-12-10T15:47:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "pravda.com.ua",
+    "source": "Pravda.com.ua",
+    "title": "Politico: Рютте попросил топгенерала проанализировать пути укрепления восточного фланга НАТО",
+    "description": "Генеральный секретарь НАТО Марк Рютте попросил главнокомандующего Альянса проанализировать систему обороны восточного фланга после того, как Польша призвала союзников помочь противостоять растущим воздушным угрозам.",
+    "url": "https://www.pravda.com.ua/rus/news/2026/12/10/8067144/",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-12T00:06:25.084890",
+    "published_at": "2026-12-10T14:35:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Rusza sprzedaż biletów na mistrzostwa Europy w lekkoatletyce. Bądź dla naszych!",
+    "description": "<strong>W styczniu ruszy sprzedaż wejściówek na mistrzostwa Europy 2028 w lekkoatletyce. Zorganizuje je pierwszy raz Polska – Superauto.pl Stadion Śląski. Właśnie zaprezentowano logo wydarzenia i uruchomiono stronę internetową: Silesia2028.pl. </strong>",
+    "url": "https://wiadomosci.onet.pl/kraj/rusza-sprzedaz-biletow-na-mistrzostwa-europy-w-lekkoatletyce-badz-dla-naszych/ekknw62",
+    "keyword": "country_terms",
+    "category": "Europe / EU",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-12T00:06:25.085127",
+    "published_at": "2026-12-10T09:40:44Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Ekspert zaskoczony wizytą Tuska w Chinach. Zwrócił uwagę na gest Xi. \"Niezwykle rzadkie\"",
+    "description": "— Ta wizyta nawet mnie zaskoczyła tonacją i sformułowaniami, których używał Donald Tusk. Mówił o przyjaznej atmosferze, mówił, że Chiny są mocarstwem, mówił, że Xi Jinping jest przywódcą światowego formatu. Myślę, że nie byłem jedynym zaskoczonym, że zaskoczo…",
+    "url": "https://wiadomosci.onet.pl/tylko-w-onecie/co-donald-tusk-osiagnal-w-chinach-prof-goralczyk-ta-wizyta-mnie-zaskoczyla/gdc2e61",
+    "keyword": "country_terms",
+    "category": "Asia / Indo-Pacific",
+    "people": [
+      "Donald Tusk"
+    ]
+  },
+  {
+    "fetched_at": "2026-12-12T00:06:25.085355",
+    "published_at": "2026-12-10T06:10:35Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Były prezydent Andrzej Duda powinien wrócić do polityki? Polacy wypowiedzieli się w sondażu",
+    "description": "Nieco ponad połowa Polaków, uważa, że były prezydent Andrzej Duda nie powinien wracać do aktywnej działalności politycznej — tak wynika z nowego sondażu SW Research przeprowadzonego dla tygodnika \"Wprost\".",
+    "url": "https://wiadomosci.onet.pl/kraj/byly-prezydent-andrzej-duda-wroci-do-polityki-co-na-to-polacy-nowy-sondaz/b4ln3jc",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": [
+      "Andrzej Duda",
+      "Mateusz Morawiecki"
+    ]
+  },
+  {
     "fetched_at": "2026-12-10T23:42:59.190638",
     "published_at": "2026-12-09T18:28:54Z",
     "source_type": "Newspaper / Magazine",
