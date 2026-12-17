@@ -1,5 +1,63 @@
 [
   {
+    "fetched_at": "2026-12-17T13:56:38.484892",
+    "published_at": "2026-12-16T12:52:27Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "EU media",
+    "source_domain": "bild.de",
+    "source": "Bild",
+    "title": "Tödliches Flugzeugdrama in Polen - Dashcam filmt Absturz",
+    "description": "Ein Kleinflugzeug fällt im Südosten Polens plötzlich wie ein Stein vom Himmel. Eine Dashcam filmt den dramatischen Absturz und einen riesigen Feuerball beim Aufprall. Nur rund 50 Meter von Wohnhäusern entfernt schlägt die Maschine auf einem Feld auf.",
+    "url": "https://www.bild.de/news/50-meter-von-wohnhaeusern-entfernt-dashcam-filmt-flugzeugabsturz-6b2282b60a225cf940a845d8",
+    "keyword": "country_terms",
+    "category": "Europe / EU",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-17T13:56:38.128720",
+    "published_at": "2026-12-16T04:04:17Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa - 16.12.2026. Pogoda na dziś",
+    "description": "Warszawa. Sprawdź, jaka pogoda będzie dziś w twoim mieście. Zobacz, czy aura w dniu 16.12.2026 sprzyjać będzie przebywaniu na świeżym powietrzu? Prognoza pogody - województwo mazowieckie. Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje …",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-16122026/223ss5j",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-17T13:56:38.128852",
+    "published_at": "2026-12-15T20:17:45Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "\"Raport Międzynarodowy\". Powrót Jaira Lapida na stanowisko szefa izraelskiej dyplomacji to zapowiedź polsko-izraelskich awantur",
+    "description": "Warto oddzielić relacje polsko-izraelskie od relacji polsko-żydowskich. Cokolwiek Jair Lapid (albo Grzegorz Braun w Polsce) powie w przyszłości, nie może zmieniać jednego. Ludzie przyzwoici powinni zabiegać o pojednanie polsko-żydowskie — w razie potrzeby rów…",
+    "url": "https://wiadomosci.onet.pl/newslettery/raport-miedzynarodowy/raport-miedzynarodowy-powrot-jaira-lapida-to-zapowiedz-polsko-izraelskich-awantur/t4x5kel",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": [
+      "Grzegorz Braun"
+    ]
+  },
+  {
+    "fetched_at": "2026-12-17T13:56:38.128963",
+    "published_at": "2026-12-15T20:15:05Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Państwa G20 opowiedziały się za Polską. Ważna deklaracja",
+    "description": "Polska będzie zapraszana do prac G20 przez kolejne cztery lata — poinformował prezydencki minister Marcin Przydacz. Zapis w tej sprawie znalazł się w deklaracji z zakończonego dziś szczytu.",
+    "url": "https://wiadomosci.onet.pl/kraj/to-nie-koniec-g20-dla-polski-marcin-przydacz-o-waznej-deklaracji/te1yvsb",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": []
+  },
+  {
     "fetched_at": "2026-12-16T17:44:59.665577",
     "published_at": "2026-12-15T17:06:55Z",
     "source_type": "Newspaper / Magazine",
