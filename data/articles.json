@@ -1,5 +1,63 @@
 [
   {
+    "fetched_at": "2026-12-20T13:00:12.837647",
+    "published_at": "2026-12-19T07:20:16Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "vedomosti.ru",
+    "source": "Vedomosti.ru",
+    "title": "Сикорский: Киеву не следует раздражать союзников",
+    "description": "Украине нужно быть более сдержанной при нанесении ударов по целям за рубежом, чтобы не вызвать недовольства союзников. Новости Ведомости, 19 декабря 2026.",
+    "url": "https://www.vedomosti.ru/politics/news/2026/12/19/1422252-ne-sleduet-razdrazhat",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-20T13:00:12.066527",
+    "published_at": "2026-12-19T04:15:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Polska przeciwko białoruskiej opozycji. Witold Jurasz: interweniowałem osobiście",
+    "description": "<strong>Upór i wytrwałość, z jakimi państwo polskie prowadzi wobec Białorusi politykę fundamentalnie sprzeczną z naszymi interesami, każą poważnie zastanowić się nad przyczynami tego stanu rzeczy.</strong>",
+    "url": "https://wiadomosci.onet.pl/swiat/polska-przeciwko-bialoruskiej-opozycji-witold-jurasz-pyta-przypadek-czy-rosyjska/6kyszme",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-20T13:00:12.066700",
+    "published_at": "2026-12-19T04:03:06Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa. Sprawdź prognozę pogody w dniu 19.12.2026",
+    "description": "Warszawa. Jaka pogoda będzie dziś w twoim mieście? Sprawdź prognozę w dniu 19.12.2026. Prezentujemy najnowsze przewidywania meteorologów. Województwo mazowieckie - aktualna prognoza pogody.",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-19122026/9jtx9ys",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-20T13:00:12.067240",
+    "published_at": "2026-12-18T16:53:11Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Donald Tusk z dużą przewagą nad Jarosławem Kaczyńskim. Istotna rola partii Morawieckiego [SONDAŻ]",
+    "description": "Jedna lista koalicji rządzącej wygrałaby z wielką przewagą nad PiS i innymi partiami prawicy. Poza Sejmem wylądowałby Rozwój Plus, ale do progu wyborczego brakuje mu niewiele. Wraz z partią Mateusza Morawieckiego cała prawica miałaby ponad 50 proc. — wynika z…",
+    "url": "https://wiadomosci.onet.pl/kraj/koalicja-z-duza-przewaga-nad-pis-istotna-rola-partii-morawieckiego-sondaz/ctc1ljs",
+    "keyword": "country_terms",
+    "category": "Europe / EU",
+    "people": [
+      "Donald Tusk"
+    ]
+  },
+  {
     "fetched_at": "2026-12-19T12:55:04.009801",
     "published_at": "2026-12-18T08:29:58Z",
     "source_type": "Newspaper / Magazine",
