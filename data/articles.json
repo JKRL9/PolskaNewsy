@@ -1,5 +1,47 @@
 [
   {
+    "fetched_at": "2026-12-21T16:33:05.989430",
+    "published_at": "2026-12-20T04:03:39Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa - 20.12.2026. Pogoda na dziś",
+    "description": "Prognoza pogody dla miasta Warszawa. Co przyniesie aura w dniu 20.12.2026? Prezentujemy najnowsze przewidywania meteorologów. Prognoza pogody - województwo mazowieckie. Czy warunki dziś pozwolą na spokojny spacer? Sprawdzamy.",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-20122026/0nszrbl",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-21T16:33:06.442505",
+    "published_at": "2026-12-19T13:04:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "pravda.com.ua",
+    "source": "Pravda.com.ua",
+    "title": "Качиньский предлагает пяти странам реформировать ЕС или создать новый союз",
+    "description": "Ярослав Качинский предлагает, чтобы Франция, Германия, Польша, Италия и Испания инициировали глубокие изменения в Европейском Союзе.",
+    "url": "https://www.pravda.com.ua/rus/news/2026/12/19/8068510/",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-21T16:33:06.442630",
+    "published_at": "2026-12-19T13:04:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "pravda.com.ua",
+    "source": "Pravda.com.ua",
+    "title": "Качинський пропонує 5 країнам реформувати ЄС або створити новий союз",
+    "description": "Ярослав Качинський пропонує, щоб Франція, Німеччина, Польща, Італія та Іспанія ініціювали глибокі зміни в Європейському Союзі.",
+    "url": "https://www.pravda.com.ua/news/2026/12/19/8068510/",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
     "fetched_at": "2026-12-20T13:00:12.837647",
     "published_at": "2026-12-19T07:20:16Z",
     "source_type": "Newspaper / Magazine",
