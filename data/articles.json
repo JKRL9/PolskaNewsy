@@ -1,5 +1,78 @@
 [
   {
+    "fetched_at": "2026-12-23T14:36:40.112305",
+    "published_at": "2026-12-22T14:30:04Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Od papierowych map do 292 mln paczek rocznie. DPD podsumowuje 35 lat działalności na polskim rynku.",
+    "description": "<strong>„Nie było żadnej nawigacji; na początek dostałem mapę i musiałem nauczyć się całej topografii miasta” – tak swoje pierwsze chwile w firmie wspomina Marek, kurier DPD od 1996 r. Firma, która zaczynała od przesyłek miejskich i kilkuosobowych zespołów ku…",
+    "url": "https://wiadomosci.onet.pl/kraj/dpd-polska-swietuje-35-lat-na-rynku-tak-zmieniala-sie-branza-kurierska/d4609x9",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-23T14:36:40.224018",
+    "published_at": "2026-12-22T12:56:56Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "EU media",
+    "source_domain": "politico.eu",
+    "source": "POLITICO.eu",
+    "title": "Poland’s president invokes Orwell’s 1984 to block bill targeting Russian disinformation",
+    "description": "In his latest clash with Donald Tusk’s government, Karol Nawrocki said the law was \"dangerous for citizens.\"",
+    "url": "https://www.politico.eu/article/poland-president-invokes-orwell-1984-block-bill-targeting-russia-disinformation/",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": [
+      "Donald Tusk",
+      "Karol Nawrocki"
+    ]
+  },
+  {
+    "fetched_at": "2026-12-23T14:36:40.112614",
+    "published_at": "2026-12-22T08:50:04Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Włodzimierz Czarzasty oczekuje przeprosin od Karola Nawrockiego. Chodzi o \"kontakty z Rosjanką\"",
+    "description": "— Zwróciłem się oficjalnie do służb. Służby sprawę wyjaśniły, przedstawiły, zbadały wszystko. Mało tego, wysłały raport w tej sprawie do prezydenta. \"Przepraszam\" oczekuję — mówił w Radiu ZET marszałek Sejmu, przypominając sprawę relacji z z Rosjanką Swietłan…",
+    "url": "https://wiadomosci.onet.pl/kraj/czarzasty-oczekuje-przeprosin-od-nawrockiego-chodzi-o-kontakty-z-rosjanka/2fet0m9",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-23T14:36:40.112815",
+    "published_at": "2026-12-22T04:03:30Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa - sprawdź prognozę pogody w dniu 22.12.2026",
+    "description": "Warszawa. Jaka będzie pogoda w mieście? Czy w dniu 22.12.2026 przydadzą się nam parasole? Przedstawiamy najnowsze przewidywania meteorologów. Województwo mazowieckie - jaka jest aktualna prognoza pogody?",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-22122026/14v1k9c",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-23T14:36:40.112980",
+    "published_at": "2026-12-21T20:40:09Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Najlepsze rozmowy roku w Onet Rano. - Kucewicz, Tomson, Baron, Piątkowski, Krajewski",
+    "description": "#płatnawspółpraca | W przedświątecznym wydaniu Onet Rano wracamy do najciekawszych rozmów, które mogliście oglądać w naszym programie w mijającym roku. Tym razem wśród tematów znalazły się kobieca seksualność, kulisy show-biznesu, przyszłość polskiej gospodar…",
+    "url": "https://wiadomosci.onet.pl/kraj/najlepsze-rozmowy-roku-w-onet-rano-kucewicz-tomson-baron-piatkowski-krajewski/rqmkfyb",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
     "fetched_at": "2026-12-22T14:45:37.441471",
     "published_at": "2026-12-21T12:02:33Z",
     "source_type": "Newspaper / Magazine",
