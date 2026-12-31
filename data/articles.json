@@ -1,5 +1,77 @@
 [
   {
+    "fetched_at": "2026-12-31T15:01:11.253590",
+    "published_at": "2026-12-30T14:05:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "To jest stadion jej przełomów. Ewa Swoboda ma marzenie i chce je spełnić u siebie",
+    "description": "<strong>Na Superauto.pl Stadionie Śląskim Ewa Swoboda pierwszy raz w karierze złamała granicę 11 sekund w biegu na 100 metrów. To tutaj doping kilkudziesięciu tysięcy kibiców pozwalał jej przekraczać własne granice. Nigdy nie ukrywała, jak ważne są dla niej ś…",
+    "url": "https://wiadomosci.onet.pl/kraj/to-jest-stadion-jej-przelomow-ewa-swoboda-ma-marzenie-i-chce-je-spelnic-u-siebie/l07nrjx",
+    "keyword": "country_terms",
+    "category": "General Poland",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-31T15:01:11.444744",
+    "published_at": "2026-12-30T12:03:53Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "EU media",
+    "source_domain": "bild.de",
+    "source": "Bild",
+    "title": "Wegen deutscher Radaranlagen? - Diese Nato-Länder will Putin zuerst angreifen",
+    "description": "Putins Geheimdienst droht Polen und Rumänien mit Angriffen auf geplante Radaranlagen. Was Deutschland damit zu tun hat.",
+    "url": "https://www.bild.de/politik/ausland-und-internationales/russland-droht-nato-staaten-mit-angriffen-wegen-deutscher-radaranlagen-6b34e7e8c30273e51803e3fb",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-31T15:01:11.253901",
+    "published_at": "2026-12-30T07:48:32Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Putin dzwoni do Helsinek, ale nie do Warszawy. Tego Polska może nauczyć się od Finlandii",
+    "description": "<strong>Władimir Putin odbył rozmowę telefoniczną z prezydentem Finlandii Alexandrem Stubbem. W trakcie tej zainicjowanej przez stronę rosyjską rozmowy Putin wyraził ubolewanie z powodu incydentu, do którego doszło kilka dni wcześniej, kiedy rosyjski pocisk m…",
+    "url": "https://wiadomosci.onet.pl/swiat/putin-dzwoni-do-helsinek-ale-nie-do-warszawy-tego-polska-moze-nauczyc-sie-od/f6rgrps",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-31T15:01:11.254190",
+    "published_at": "2026-12-30T04:01:28Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa: Jaka pogoda na dziś? Prognoza w dniu 30.12.2026",
+    "description": "Warszawa - jaka będzie pogoda w twoim mieście? Czy aura w dniu 30.12.2026 sprzyjać będzie przebywaniu na świeżym powietrzu? Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne. Prognoza pogody - województwo mazowieckie.",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-30122026/7c735dh",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2026-12-31T15:01:11.444958",
+    "published_at": "2026-12-29T16:28:15Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "EU media",
+    "source_domain": "bild.de",
+    "source": "Bild",
+    "title": "Tusk warnt vor Nato-Spaltung - Polen geht nach Drohnen-Absturz auf Putin los",
+    "description": "Nach einer Drohne im polnischen Luftraum wirft Tusk Putin vor, die Nato zu spalten. Was hinter den Reaktionen auf Vorfälle in Polen und Finnland steckt.",
+    "url": "https://www.bild.de/politik/ausland-und-internationales/tusk-warnt-vor-spaltung-der-nato-polen-geht-nach-absturz-einer-kampfdrohne-auf-putin-los-6b33cd535a25007e0a3702a9",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": [
+      "Donald Tusk"
+    ]
+  },
+  {
     "fetched_at": "2026-12-30T14:51:05.160693",
     "published_at": "2026-12-29T06:22:57Z",
     "source_type": "Newspaper / Magazine",
