@@ -1,5 +1,49 @@
 [
   {
+    "fetched_at": "2027-01-01T15:31:54.993945",
+    "published_at": "2026-12-31T14:20:00Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Eastern media",
+    "source_domain": "pravda.com.ua",
+    "source": "Pravda.com.ua",
+    "title": "Зеленський поговорив з Туском про пріоритети на наступний рік",
+    "description": "Президент Володимир Зеленський провів телефонну розмову з прем'єр-міністром Польщі Дональдом Туском, під час якої говорив про пріоритети на наступний рік.",
+    "url": "https://www.pravda.com.ua/news/2026/12/31/8070258/",
+    "keyword": "country_terms",
+    "category": "Politics",
+    "people": []
+  },
+  {
+    "fetched_at": "2027-01-01T15:31:54.322284",
+    "published_at": "2026-12-31T04:03:28Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Warszawa: jaka pogoda czeka nas 31.12.2026?",
+    "description": "Warszawa - czy dziś będzie ciepło w twoim mieście? Co przyniesie aura w dniu 31.12.2026? Prezentujemy najnowsze przewidywania meteorologów. Prognoza pogody - województwo mazowieckie.",
+    "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-31122026/hh0ejzy",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": []
+  },
+  {
+    "fetched_at": "2027-01-01T15:31:54.322596",
+    "published_at": "2026-12-30T18:12:13Z",
+    "source_type": "Newspaper / Magazine",
+    "media_group": "Polish media",
+    "source_domain": "onet.pl",
+    "source": "Onet.pl",
+    "title": "Kreml przypomniał żądania dotyczące granic NATO. Radosław Sikorski ma inną propozycję",
+    "description": "\"Alternatywnie moglibyśmy cofnąć czas do 1994 roku, a Rosja mogłaby zwrócić Ukrainie głowice jądrowe\" — napisał Radosław Sikorski, dołączając się do reakcji ukraińskiego ministra spraw zagranicznych na wypowiedź Siergieja Ławrowa dotyczącą granic NATO.",
+    "url": "https://wiadomosci.onet.pl/kraj/lawrow-chce-powrotu-nato-do-granic-z-1997-r-sikorski-wskazal-inna-date/kqtzz87",
+    "keyword": "country_terms",
+    "category": "Security",
+    "people": [
+      "Radosław Sikorski"
+    ]
+  },
+  {
     "fetched_at": "2026-12-31T15:01:11.253590",
     "published_at": "2026-12-30T14:05:00Z",
     "source_type": "Newspaper / Magazine",
